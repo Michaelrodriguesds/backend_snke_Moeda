@@ -1,0 +1,12 @@
+# Versões soltas de propósito (sem "==" travado): isso deixa o pip escolher
+# automaticamente a versão mais recente com wheel pronta pra sua versão exata
+# de Python, em vez de travar numa versão que pode não ter sido compilada
+# ainda pra Python muito novo (ex.: 3.13/3.14).
+fastapi>=0.115
+uvicorn>=0.32
+motor>=3.6
+pydantic>=2.9
+python-dotenv>=1.0
+python-multipart>=0.0.9
+email-validator>=2.0
+websockets>=13
